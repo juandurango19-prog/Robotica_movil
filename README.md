@@ -7,6 +7,8 @@ Robot móvil con **ESP32** que se controla desde el navegador, sin aplicaciones 
 
 La página incluye un **radar de proximidad 360°** en tiempo real y paneles de ajuste, de modo que se puede calibrar el robot sin reprogramar el ESP32.
 
+![Robots robotica movil](assets/Robots.jpeg)
+
 ---
 
 ## Características
