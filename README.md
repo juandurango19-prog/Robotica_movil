@@ -98,6 +98,12 @@ No necesita librerías externas: usa `WiFi`, `WebServer` y `Preferences`, inclui
 3. Elige la pestaña **Autónomo** o **Control remoto**.
 
 > Cambia el SSID y la contraseña en el código antes de usarlo en un entorno compartido.
+---
+## Diagrama de Estados
+
+![Diagrama de estados para el movimiento autonomo](autonomo-diagrama.png)
+
+![Diagrama de estados para el control remoto](controlremote-diagram.png)
 
 ---
 
